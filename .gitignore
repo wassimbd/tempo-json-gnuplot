@@ -1,0 +1,23 @@
+# Binaires
+bin/
+tempo
+
+# Fichiers objets
+*.o
+
+# Fichiers générés par gnuplot
+*.png
+
+# Scripts temporaires générés
+plot-timeseries
+
+# Fichiers temporaires
+*~
+*.swp
+
+# Dossiers de build éventuels
+build/
+
+# Cache divers
+.cache/
+
